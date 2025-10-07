@@ -10,7 +10,7 @@
     "coverage:summary": "nyc report --temp-dir=.nyc_output --reporter=text-summary --cwd=. --exclude-after-remap false"
   },
   "devDependencies": {
-    "ts-loader": "^9.4.2",
-    "typescript": "^5.0.2"
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3"
   }
 }
